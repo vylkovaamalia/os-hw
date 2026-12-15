@@ -1,0 +1,89 @@
+[  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.001] ONLINE car port=52543
+[  0.001] ARRIVE car #1 priority=0
+[  0.001] QUEUE car #1 в очереди 1
+[  0.001] CAR_ENTER car #1 ожидание 0.000 с
+[  0.011] ARRIVE car #2 priority=0
+[  0.011] QUEUE car #2 в очереди 1
+[  0.021] ARRIVE car #3 priority=0
+[  0.021] REJECT car #3 очередь заполнена
+[  0.042] ARRIVE car #4 priority=0
+[  0.042] REJECT car #4 очередь заполнена
+[  0.052] ARRIVE car #5 priority=0
+[  0.052] REJECT car #5 очередь заполнена
+[  0.062] ARRIVE car #6 priority=0
+[  0.062] REJECT car #6 очередь заполнена
+[  0.072] ARRIVE car #7 priority=0
+[  0.072] REJECT car #7 очередь заполнена
+[  0.082] ARRIVE car #8 priority=0
+[  0.082] REJECT car #8 очередь заполнена
+[  0.092] ARRIVE car #9 priority=0
+[  0.092] REJECT car #9 очередь заполнена
+[  0.102] ARRIVE car #10 priority=0
+[  0.102] REJECT car #10 очередь заполнена
+[  0.113] ARRIVE car #11 priority=0
+[  0.113] REJECT car #11 очередь заполнена
+[  0.133] ARRIVE car #12 priority=0
+[  0.133] REJECT car #12 очередь заполнена
+[  0.143] ARRIVE car #13 priority=0
+[  0.143] REJECT car #13 очередь заполнена
+[  0.153] ARRIVE car #14 priority=0
+[  0.153] REJECT car #14 очередь заполнена
+[  0.183] ARRIVE car #15 priority=0
+[  0.183] REJECT car #15 очередь заполнена
+[  0.204] ARRIVE car #16 priority=0
+[  0.204] REJECT car #16 очередь заполнена
+[  0.214] ARRIVE car #17 priority=0
+[  0.214] REJECT car #17 очередь заполнена
+[  0.234] ARRIVE car #18 priority=0
+[  0.234] REJECT car #18 очередь заполнена
+[  0.244] ARRIVE car #19 priority=0
+[  0.244] REJECT car #19 очередь заполнена
+[  0.254] ARRIVE car #20 priority=0
+[  0.254] REJECT car #20 очередь заполнена
+[  0.264] ARRIVE car #21 priority=0
+[  0.264] REJECT car #21 очередь заполнена
+[  0.274] ARRIVE car #22 priority=0
+[  0.274] REJECT car #22 очередь заполнена
+[  0.285] ARRIVE car #23 priority=0
+[  0.285] REJECT car #23 очередь заполнена
+[  0.305] ARRIVE car #24 priority=0
+[  0.305] REJECT car #24 очередь заполнена
+[  0.315] ARRIVE car #25 priority=0
+[  0.315] REJECT car #25 очередь заполнена
+[  0.326] ARRIVE car #26 priority=0
+[  0.326] REJECT car #26 очередь заполнена
+[  0.356] ARRIVE car #27 priority=0
+[  0.356] REJECT car #27 очередь заполнена
+[  0.366] ARRIVE car #28 priority=0
+[  0.366] REJECT car #28 очередь заполнена
+[  0.386] ARRIVE car #29 priority=0
+[  0.386] REJECT car #29 очередь заполнена
+[  0.427] ARRIVE car #30 priority=0
+[  0.427] REJECT car #30 очередь заполнена
+[  0.457] ARRIVE car #31 priority=0
+[  0.457] REJECT car #31 очередь заполнена
+[  0.467] ARRIVE car #32 priority=0
+[  0.467] REJECT car #32 очередь заполнена
+[  0.477] ARRIVE car #33 priority=0
+[  0.477] REJECT car #33 очередь заполнена
+[  0.487] ARRIVE car #34 priority=0
+[  0.487] REJECT car #34 очередь заполнена
+[  0.498] ARRIVE car #35 priority=0
+[  0.498] REJECT car #35 очередь заполнена
+[  0.508] ARRIVE car #36 priority=0
+[  0.508] REJECT car #36 очередь заполнена
+[  0.548] ARRIVE car #37 priority=0
+[  0.548] REJECT car #37 очередь заполнена
+[  0.558] ARRIVE car #38 priority=0
+[  0.558] REJECT car #38 очередь заполнена
+[  0.568] ARRIVE car #39 priority=0
+[  0.568] REJECT car #39 очередь заполнена
+[  0.578] ARRIVE car #40 priority=0
+[  0.578] REJECT car #40 очередь заполнена
+[  0.599] ARRIVE car #41 priority=0
+[  0.599] REJECT car #41 очередь заполнена
+[  0.609] TOTAL served=0 car=0 up=0 down=0 rejected=39/0/0
+[  0.609] LEFT car=1 up=0 down=0 group=0 active=1 state=ROAD_OPEN
+[  0.609] WAIT car #2 priority=0
+STOP shift-end
