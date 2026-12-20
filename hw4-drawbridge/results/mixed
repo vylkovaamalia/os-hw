@@ -1,0 +1,149 @@
+[  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.002] ONLINE observer fd=4
+[  0.002] ONLINE observer fd=5
+[  0.028] ONLINE car fd=6
+[  0.038] ARRIVE car #1 priority=0
+[  0.038] QUEUE car #1 в очереди 1
+[  0.038] CAR_ENTER car #1 ожидание 0.000 с
+[  0.052] ONLINE up fd=7
+[  0.052] ONLINE down fd=8
+[  0.062] ARRIVE up #2 priority=1
+[  0.062] QUEUE up #2 в очереди 1
+[  0.062] ROAD_STOP въезд запрещён
+[  0.062] CLOSING время операции 0.040 с
+[  0.062] ARRIVE down #3 priority=0
+[  0.062] QUEUE down #3 в очереди 1
+[  0.103] CLEARING шлагбаумы закрыты, ждём освобождения моста
+[  0.133] ARRIVE down #4 priority=0
+[  0.134] QUEUE down #4 в очереди 2
+[  0.149] ARRIVE car #5 priority=0
+[  0.149] QUEUE car #5 в очереди 1
+[  0.240] ARRIVE car #6 priority=0
+[  0.240] QUEUE car #6 в очереди 2
+[  0.244] ARRIVE up #7 priority=1
+[  0.244] QUEUE up #7 в очереди 2
+[  0.285] ARRIVE up #8 priority=1
+[  0.285] QUEUE up #8 в очереди 3
+[  0.295] CAR_EXIT car #1
+[  0.295] ROAD_CLEAR полотно свободно
+[  0.295] RAISING время операции 0.120 с
+[  0.295] ARRIVE up #9 priority=1
+[  0.295] QUEUE up #9 в очереди 4
+[  0.310] OFFLINE observer fd=4
+[  0.313] ONLINE observer fd=4
+[  0.386] ARRIVE car #10 priority=0
+[  0.386] QUEUE car #10 в очереди 3
+[  0.406] ARRIVE car #11 priority=0
+[  0.406] QUEUE car #11 в очереди 4
+[  0.416] GROUP up #2 место 1
+[  0.416] GROUP down #3 место 2
+[  0.416] SHIPS_PASSING пролёт поднят, проход разрешён, группа 2
+[  0.416] SHIP_ENTER up #2 ожидание 0.354 с
+[  0.467] SHIP_EXIT up #2
+[  0.467] SHIP_ENTER down #3 ожидание 0.405 с
+[  0.520] SHIP_EXIT down #3
+[  0.520] WATER_STOP проход запрещён
+[  0.520] LOWERING время операции 0.040 с
+[  0.528] ARRIVE up #12 priority=1
+[  0.528] QUEUE up #12 в очереди 4
+[  0.569] LOCKED пролёт опущен и зафиксирован
+[  0.569] OPENING время операции 0.040 с
+[  0.599] ARRIVE up #13 priority=1
+[  0.599] QUEUE up #13 в очереди 5
+[  0.600] ARRIVE down #14 priority=0
+[  0.600] QUEUE down #14 в очереди 2
+[  0.610] ARRIVE up #15 priority=1
+[  0.610] QUEUE up #15 в очереди 6
+[  0.610] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.610] CAR_ENTER car #5 ожидание 0.461 с
+[  0.610] ROAD_STOP въезд запрещён
+[  0.610] CLOSING время операции 0.040 с
+[  0.650] CLEARING шлагбаумы закрыты, ждём освобождения моста
+[  0.782] ARRIVE car #16 priority=0
+[  0.782] QUEUE car #16 в очереди 4
+[  0.812] ARRIVE car #17 priority=0
+[  0.812] QUEUE car #17 в очереди 5
+[  0.822] ARRIVE up #18 priority=1
+[  0.822] QUEUE up #18 в очереди 7
+[  0.862] CAR_EXIT car #5
+[  0.862] ROAD_CLEAR полотно свободно
+[  0.862] RAISING время операции 0.120 с
+[  0.872] ARRIVE up #19 priority=1
+[  0.872] QUEUE up #19 в очереди 8
+[  0.883] ARRIVE down #20 priority=0
+[  0.883] QUEUE down #20 в очереди 3
+[  0.893] ARRIVE down #21 priority=0
+[  0.893] QUEUE down #21 в очереди 4
+[  0.984] GROUP down #4 место 1
+[  0.984] GROUP up #7 место 2
+[  0.984] SHIPS_PASSING пролёт поднят, проход разрешён, группа 2
+[  0.984] SHIP_ENTER down #4 ожидание 0.851 с
+[  1.014] ARRIVE car #22 priority=0
+[  1.014] QUEUE car #22 в очереди 6
+[  1.025] ARRIVE up #23 priority=1
+[  1.025] QUEUE up #23 в очереди 8
+[  1.035] SHIP_EXIT down #4
+[  1.035] SHIP_ENTER up #7 ожидание 0.791 с
+[  1.045] ARRIVE car #24 priority=0
+[  1.045] QUEUE car #24 в очереди 7
+[  1.045] ARRIVE up #25 priority=1
+[  1.045] QUEUE up #25 в очереди 9
+[  1.086] SHIP_EXIT up #7
+[  1.086] WATER_STOP проход запрещён
+[  1.086] LOWERING время операции 0.040 с
+[  1.105] ARRIVE car #26 priority=0
+[  1.105] QUEUE car #26 в очереди 8
+[  1.126] LOCKED пролёт опущен и зафиксирован
+[  1.126] OPENING время операции 0.040 с
+[  1.128] ARRIVE up #27 priority=1
+[  1.128] QUEUE up #27 в очереди 10
+[  1.136] ARRIVE car #28 priority=0
+[  1.136] QUEUE car #28 в очереди 9
+[  1.149] ARRIVE up #29 priority=1
+[  1.149] QUEUE up #29 в очереди 11
+[  1.169] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  1.169] CAR_ENTER car #6 ожидание 0.929 с
+[  1.169] ROAD_STOP въезд запрещён
+[  1.169] CLOSING время операции 0.040 с
+[  1.177] ARRIVE down #30 priority=0
+[  1.177] QUEUE down #30 в очереди 4
+[  1.217] CLEARING шлагбаумы закрыты, ждём освобождения моста
+[  1.268] ARRIVE down #31 priority=0
+[  1.268] QUEUE down #31 в очереди 5
+[  1.292] ARRIVE car #32 priority=0
+[  1.292] QUEUE car #32 в очереди 9
+[  1.328] ARRIVE down #33 priority=0
+[  1.328] QUEUE down #33 в очереди 6
+[  1.363] ARRIVE car #34 priority=0
+[  1.363] QUEUE car #34 в очереди 10
+[  1.423] CAR_EXIT car #6
+[  1.424] TOTAL served=7 car=3 up=2 down=2 rejected=0/0/0
+[  1.424] LEFT car=10 up=11 down=6 group=0 active=0 state=CLEARING
+[  1.424] WAIT up #8 priority=1
+[  1.424] WAIT up #9 priority=1
+[  1.424] WAIT car #10 priority=0
+[  1.424] WAIT car #11 priority=0
+[  1.424] WAIT up #12 priority=1
+[  1.424] WAIT up #13 priority=1
+[  1.424] WAIT down #14 priority=0
+[  1.424] WAIT up #15 priority=1
+[  1.424] WAIT car #16 priority=0
+[  1.424] WAIT car #17 priority=0
+[  1.424] WAIT up #18 priority=1
+[  1.424] WAIT up #19 priority=1
+[  1.424] WAIT down #20 priority=0
+[  1.424] WAIT down #21 priority=0
+[  1.424] WAIT car #22 priority=0
+[  1.424] WAIT up #23 priority=1
+[  1.424] WAIT car #24 priority=0
+[  1.424] WAIT up #25 priority=1
+[  1.424] WAIT car #26 priority=0
+[  1.424] WAIT up #27 priority=1
+[  1.424] WAIT car #28 priority=0
+[  1.424] WAIT up #29 priority=1
+[  1.424] WAIT down #30 priority=0
+[  1.424] WAIT down #31 priority=0
+[  1.424] WAIT car #32 priority=0
+[  1.424] WAIT down #33 priority=0
+[  1.424] WAIT car #34 priority=0
+STOP max-served

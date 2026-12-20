@@ -1,0 +1,24 @@
+[  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.002] ONLINE observer fd=4
+[  0.003] ONLINE car fd=5
+[  0.003] ARRIVE car #1 priority=0
+[  0.003] QUEUE car #1 в очереди 1
+[  0.003] ARRIVE car #2 priority=1
+[  0.003] QUEUE car #2 в очереди 2
+[  0.003] ARRIVE car #3 priority=0
+[  0.003] QUEUE car #3 в очереди 3
+[  0.003] CAR_ENTER car #2 ожидание 0.000 с
+[  0.004] OFFLINE car fd=5
+[  0.007] ONLINE car fd=5
+[  0.017] ARRIVE car #4 priority=0
+[  0.017] QUEUE car #4 в очереди 3
+[  0.088] CAR_EXIT car #2
+[  0.088] CAR_ENTER car #1 ожидание 0.085 с
+[  0.169] CAR_EXIT car #1
+[  0.169] CAR_ENTER car #3 ожидание 0.166 с
+[  0.250] CAR_EXIT car #3
+[  0.250] CAR_ENTER car #4 ожидание 0.232 с
+[  0.331] CAR_EXIT car #4
+[  0.331] TOTAL served=4 car=4 up=0 down=0 rejected=0/0/0
+[  0.331] LEFT car=0 up=0 down=0 group=0 active=0 state=ROAD_OPEN
+STOP max-served

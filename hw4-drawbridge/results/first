@@ -1,0 +1,31 @@
+[  0.002] ONLINE observer fd=4
+STATE ROAD_OPEN car=0 up=0 down=0 group=0 active=-#0 served=0
+[  0.002] ONLINE observer fd=5
+[  0.028] ONLINE car fd=6
+[  0.038] ARRIVE car #1 priority=0
+[  0.038] QUEUE car #1 в очереди 1
+[  0.038] CAR_ENTER car #1 ожидание 0.000 с
+[  0.052] ONLINE up fd=7
+[  0.052] ONLINE down fd=8
+[  0.062] ARRIVE up #2 priority=1
+[  0.062] QUEUE up #2 в очереди 1
+[  0.062] ROAD_STOP въезд запрещён
+[  0.062] CLOSING время операции 0.040 с
+[  0.062] ARRIVE down #3 priority=0
+[  0.062] QUEUE down #3 в очереди 1
+[  0.103] CLEARING шлагбаумы закрыты, ждём освобождения моста
+[  0.133] ARRIVE down #4 priority=0
+[  0.134] QUEUE down #4 в очереди 2
+[  0.149] ARRIVE car #5 priority=0
+[  0.149] QUEUE car #5 в очереди 1
+[  0.240] ARRIVE car #6 priority=0
+[  0.240] QUEUE car #6 в очереди 2
+[  0.244] ARRIVE up #7 priority=1
+[  0.244] QUEUE up #7 в очереди 2
+[  0.285] ARRIVE up #8 priority=1
+[  0.285] QUEUE up #8 в очереди 3
+[  0.295] CAR_EXIT car #1
+[  0.295] ROAD_CLEAR полотно свободно
+[  0.295] RAISING время операции 0.120 с
+[  0.295] ARRIVE up #9 priority=1
+[  0.295] QUEUE up #9 в очереди 4

@@ -1,0 +1,8 @@
+[  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.100] ONLINE observer fd=4
+[  0.103] ONLINE observer fd=5
+[  0.124] ONLINE car fd=6
+[  0.161] OFFLINE observer fd=4
+[  3.000] TOTAL served=3 car=3 up=0 down=0 rejected=17997/0/0
+[  3.001] LEFT car=0 up=0 down=0 group=0 active=0 state=ROAD_OPEN
+STOP shift-end
