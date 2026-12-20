@@ -1,0 +1,10 @@
+[t=  0.000] START seed=1 strategy=fifo max_served=0 shift_end=0
+[t=  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[t=  0.016] ARRIVE car id=1 priority=0
+[t=  0.016] QUEUE car id=1 size=1
+[t=  0.016] CAR_ENTER car id=1 wait=0.000
+[t=  0.026] STOP SIGINT
+[t=  0.041] === Итог ===
+[t=  0.041] SERVED total=0 cars=0 up=0 down=0
+[t=  0.041] REJECTED cars=0 up=0 down=0
+[t=  0.041] LEFT cars=0 up=0 down=0 group=0 active=1

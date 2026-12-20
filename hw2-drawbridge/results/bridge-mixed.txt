@@ -1,0 +1,138 @@
+[t=  0.000] START seed=1 strategy=fifo max_served=7 shift_end=0
+[t=  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[t=  0.015] ARRIVE up id=1 priority=0
+[t=  0.015] QUEUE up id=1 size=1
+[t=  0.015] ROAD_STOP въезд запрещён
+[t=  0.015] BARRIER_CLOSE_START
+[t=  0.036] BARRIER_CLOSE_DONE
+[t=  0.036] ROAD_CLEAR дорожное полотно свободно
+[t=  0.036] RAISE_START
+[t=  0.066] RAISE_DONE
+[t=  0.066] GROUP up id=1 place=1
+[t=  0.066] WATER_OPEN проход разрешён, судов в группе 1
+[t=  0.066] SHIP_ENTER up id=1 wait=0.050
+[t=  0.096] SHIP_EXIT up id=1
+[t=  0.096] WATER_STOP проход запрещён
+[t=  0.096] LOWER_START
+[t=  0.099] ARRIVE down id=2 priority=0
+[t=  0.099] QUEUE down id=2 size=1
+[t=  0.101] ARRIVE car id=3 priority=0
+[t=  0.101] QUEUE car id=3 size=1
+[t=  0.123] ARRIVE down id=4 priority=0
+[t=  0.124] QUEUE down id=4 size=2
+[t=  0.126] LOWER_DONE
+[t=  0.126] LOCKED пролёт зафиксирован
+[t=  0.126] BARRIER_OPEN_START
+[t=  0.146] BARRIER_OPEN_DONE
+[t=  0.146] ROAD_OPEN проезд разрешён
+[t=  0.146] CAR_ENTER car id=3 wait=0.046
+[t=  0.146] ROAD_STOP въезд запрещён
+[t=  0.147] BARRIER_CLOSE_START
+[t=  0.167] BARRIER_CLOSE_DONE
+[t=  0.197] ARRIVE car id=5 priority=0
+[t=  0.197] QUEUE car id=5 size=1
+[t=  0.253] ARRIVE car id=6 priority=0
+[t=  0.253] QUEUE car id=6 size=2
+[t=  0.340] ARRIVE car id=7 priority=0
+[t=  0.340] QUEUE car id=7 size=3
+[t=  0.380] ARRIVE car id=8 priority=0
+[t=  0.380] QUEUE car id=8 size=4
+[t=  0.387] ARRIVE car id=9 priority=0
+[t=  0.387] QUEUE car id=9 size=5
+[t=  0.391] ARRIVE up id=10 priority=0
+[t=  0.391] QUEUE up id=10 size=1
+[t=  0.396] CAR_EXIT car id=3
+[t=  0.396] ROAD_CLEAR дорожное полотно свободно
+[t=  0.397] RAISE_START
+[t=  0.427] RAISE_DONE
+[t=  0.427] GROUP down id=2 place=1
+[t=  0.427] GROUP down id=4 place=2
+[t=  0.427] WATER_OPEN проход разрешён, судов в группе 2
+[t=  0.427] SHIP_ENTER down id=2 wait=0.328
+[t=  0.428] ARRIVE up id=11 priority=0
+[t=  0.428] QUEUE up id=11 size=2
+[t=  0.457] SHIP_EXIT down id=2
+[t=  0.457] SHIP_ENTER down id=4 wait=0.334
+[t=  0.485] ARRIVE car id=12 priority=0
+[t=  0.485] QUEUE car id=12 size=6
+[t=  0.487] SHIP_EXIT down id=4
+[t=  0.487] WATER_STOP проход запрещён
+[t=  0.487] LOWER_START
+[t=  0.492] ARRIVE up id=13 priority=0
+[t=  0.492] QUEUE up id=13 size=3
+[t=  0.513] ARRIVE car id=14 priority=0
+[t=  0.513] QUEUE car id=14 size=7
+[t=  0.517] LOWER_DONE
+[t=  0.517] LOCKED пролёт зафиксирован
+[t=  0.517] BARRIER_OPEN_START
+[t=  0.537] BARRIER_OPEN_DONE
+[t=  0.537] ROAD_OPEN проезд разрешён
+[t=  0.538] CAR_ENTER car id=5 wait=0.340
+[t=  0.538] ROAD_STOP въезд запрещён
+[t=  0.538] BARRIER_CLOSE_START
+[t=  0.558] BARRIER_CLOSE_DONE
+[t=  0.561] ARRIVE car id=15 priority=0
+[t=  0.562] QUEUE car id=15 size=7
+[t=  0.570] ARRIVE car id=16 priority=0
+[t=  0.570] QUEUE car id=16 size=8
+[t=  0.576] ARRIVE up id=17 priority=0
+[t=  0.576] QUEUE up id=17 size=4
+[t=  0.588] ARRIVE down id=18 priority=0
+[t=  0.588] QUEUE down id=18 size=1
+[t=  0.602] ARRIVE down id=19 priority=0
+[t=  0.602] QUEUE down id=19 size=2
+[t=  0.631] ARRIVE up id=20 priority=0
+[t=  0.631] QUEUE up id=20 size=5
+[t=  0.727] ARRIVE down id=21 priority=0
+[t=  0.727] QUEUE down id=21 size=3
+[t=  0.748] ARRIVE car id=22 priority=0
+[t=  0.748] QUEUE car id=22 size=9
+[t=  0.753] ARRIVE car id=23 priority=0
+[t=  0.753] QUEUE car id=23 size=10
+[t=  0.774] ARRIVE car id=24 priority=0
+[t=  0.774] QUEUE car id=24 size=11
+[t=  0.788] CAR_EXIT car id=5
+[t=  0.788] ROAD_CLEAR дорожное полотно свободно
+[t=  0.788] RAISE_START
+[t=  0.813] ARRIVE car id=25 priority=0
+[t=  0.813] QUEUE car id=25 size=12
+[t=  0.818] RAISE_DONE
+[t=  0.818] GROUP up id=10 place=1
+[t=  0.818] GROUP up id=11 place=2
+[t=  0.818] WATER_OPEN проход разрешён, судов в группе 2
+[t=  0.818] SHIP_ENTER up id=10 wait=0.427
+[t=  0.831] ARRIVE car id=26 priority=0
+[t=  0.831] QUEUE car id=26 size=13
+[t=  0.845] ARRIVE car id=27 priority=0
+[t=  0.845] QUEUE car id=27 size=14
+[t=  0.848] SHIP_EXIT up id=10
+[t=  0.848] SHIP_ENTER up id=11 wait=0.421
+[t=  0.878] ARRIVE up id=28 priority=0
+[t=  0.878] QUEUE up id=28 size=4
+[t=  0.879] SHIP_EXIT up id=11
+[t=  0.879] STOP max-served
+[t=  0.899] === Итог ===
+[t=  0.899] SERVED total=7 cars=2 up=3 down=2
+[t=  0.899] REJECTED cars=0 up=0 down=0
+[t=  0.899] LEFT cars=14 up=4 down=3 group=0 active=0
+[t=  0.899] WAIT car id=6 priority=0
+[t=  0.899] WAIT car id=7 priority=0
+[t=  0.899] WAIT car id=8 priority=0
+[t=  0.899] WAIT car id=9 priority=0
+[t=  0.899] WAIT car id=12 priority=0
+[t=  0.899] WAIT up id=13 priority=0
+[t=  0.899] WAIT car id=14 priority=0
+[t=  0.899] WAIT car id=15 priority=0
+[t=  0.899] WAIT car id=16 priority=0
+[t=  0.899] WAIT up id=17 priority=0
+[t=  0.899] WAIT down id=18 priority=0
+[t=  0.899] WAIT down id=19 priority=0
+[t=  0.899] WAIT up id=20 priority=0
+[t=  0.899] WAIT down id=21 priority=0
+[t=  0.899] WAIT car id=22 priority=0
+[t=  0.899] WAIT car id=23 priority=0
+[t=  0.899] WAIT car id=24 priority=0
+[t=  0.899] WAIT car id=25 priority=0
+[t=  0.899] WAIT car id=26 priority=0
+[t=  0.899] WAIT car id=27 priority=0
+[t=  0.899] WAIT up id=28 priority=0
