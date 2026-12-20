@@ -1,0 +1,21 @@
+[  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.002] ONLINE up fd=4
+[  0.012] ARRIVE up #1 priority=0
+[  0.012] QUEUE up #1 в очереди 1
+[  0.012] ROAD_STOP въезд запрещён
+[  0.012] CLOSING время операции 0.040 с
+[  0.026] ONLINE down fd=5
+[  0.036] ARRIVE down #2 priority=1
+[  0.036] QUEUE down #2 в очереди 1
+[  0.056] CLEARING шлагбаумы закрыты, ждём освобождения моста
+[  0.056] ROAD_CLEAR полотно свободно
+[  0.056] RAISING время операции 0.120 с
+[  0.177] GROUP up #1 место 1
+[  0.177] GROUP down #2 место 2
+[  0.177] SHIPS_PASSING пролёт поднят, проход разрешён, группа 2
+[  0.177] SHIP_ENTER up #1 ожидание 0.165 с
+[  0.228] SHIP_EXIT up #1
+[  0.228] SHIP_ENTER down #2 ожидание 0.192 с
+[  0.234] TOTAL served=1 car=0 up=1 down=0 rejected=0/0/0
+[  0.234] LEFT car=0 up=0 down=0 group=0 active=2 state=SHIPS_PASSING
+STOP signal

@@ -1,0 +1,5 @@
+[  0.012] ARRIVE car #1 priority=0
+[  0.012] QUEUE car #1 в очереди 1
+[  0.012] CAR_ENTER car #1 ожидание 0.000 с
+[  0.062] CAR_EXIT car #1
+STOP max-served

@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.15)
+project(bridge LANGUAGES C)
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+add_compile_definitions(_DEFAULT_SOURCE)
+add_compile_options(-Wall -Wextra -Wpedantic)
+
+add_executable(server src/server.c src/config.c src/bridge.c src/net.c)
+add_executable(transport src/transport.c src/net.c)
+add_executable(observer src/observer.c src/net.c)
+target_link_libraries(transport PRIVATE m)

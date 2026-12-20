@@ -1,0 +1,5 @@
+[  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[  0.002] ONLINE car fd=4
+[  0.062] TOTAL served=1 car=1 up=0 down=0 rejected=0/0/0
+[  0.062] LEFT car=0 up=0 down=0 group=0 active=0 state=ROAD_OPEN
+STOP max-served
