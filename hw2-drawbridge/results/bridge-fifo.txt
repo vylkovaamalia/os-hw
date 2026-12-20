@@ -1,0 +1,42 @@
+[t=  0.000] START seed=1 strategy=fifo max_served=2 shift_end=0
+[t=  0.000] ROAD_OPEN шлагбаумы открыты, проезд разрешён
+[t=  0.004] ARRIVE up id=1 priority=0
+[t=  0.004] QUEUE up id=1 size=1
+[t=  0.004] ROAD_STOP въезд запрещён
+[t=  0.004] BARRIER_CLOSE_START
+[t=  0.084] BARRIER_CLOSE_DONE
+[t=  0.084] ROAD_CLEAR дорожное полотно свободно
+[t=  0.084] RAISE_START
+[t=  0.090] ARRIVE up id=2 priority=0
+[t=  0.090] QUEUE up id=2 size=2
+[t=  0.098] ARRIVE up id=3 priority=1
+[t=  0.098] QUEUE up id=3 size=3
+[t=  0.113] ARRIVE up id=4 priority=0
+[t=  0.113] QUEUE up id=4 size=4
+[t=  0.133] ARRIVE up id=5 priority=0
+[t=  0.133] QUEUE up id=5 size=5
+[t=  0.145] ARRIVE up id=6 priority=1
+[t=  0.145] QUEUE up id=6 size=6
+[t=  0.202] ARRIVE up id=7 priority=0
+[t=  0.202] QUEUE up id=7 size=7
+[t=  0.204] RAISE_DONE
+[t=  0.204] GROUP up id=1 place=1
+[t=  0.204] GROUP up id=2 place=2
+[t=  0.204] GROUP up id=3 place=3
+[t=  0.204] GROUP up id=4 place=4
+[t=  0.204] GROUP up id=5 place=5
+[t=  0.204] WATER_OPEN проход разрешён, судов в группе 5
+[t=  0.204] SHIP_ENTER up id=1 wait=0.201
+[t=  0.215] SHIP_EXIT up id=1
+[t=  0.215] SHIP_ENTER up id=2 wait=0.125
+[t=  0.225] SHIP_EXIT up id=2
+[t=  0.225] STOP max-served
+[t=  0.237] === Итог ===
+[t=  0.237] SERVED total=2 cars=0 up=2 down=0
+[t=  0.237] REJECTED cars=0 up=0 down=0
+[t=  0.237] LEFT cars=0 up=2 down=0 group=3 active=0
+[t=  0.237] WAIT up id=6 priority=1
+[t=  0.237] WAIT up id=7 priority=0
+[t=  0.237] IN_GROUP up id=3
+[t=  0.237] IN_GROUP up id=4
+[t=  0.237] IN_GROUP up id=5
